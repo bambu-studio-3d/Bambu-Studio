@@ -1,0 +1,10 @@
+[printer]
+model = "X1-Carbon"
+nozzle_mm = 0.4
+bed_type = "textured_pei"
+lan_only_mode = true
+
+[slicer]
+arc_fitting = true
+ams_flush_multiplier = 0.75
+prime_tower_enabled = true

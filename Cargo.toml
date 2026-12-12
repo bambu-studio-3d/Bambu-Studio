@@ -1,0 +1,9 @@
+[package]
+name = "bambu-ams-calc"
+version = "2.8.3"
+edition = "2021"
+description = "AMS filament flush volume and build-plate estimator for BambuStudio"
+
+[[bin]]
+name = "bambu-ams-calc"
+path = "src/main.rs"
